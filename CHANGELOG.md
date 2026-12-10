@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.8.0](https://github.com/OneLiteFeatherNET/Corvus/compare/v0.7.1...v0.8.0) (2026-12-10)
+
+
+### Features
+
+* **services:** import parquet history into iceberg tables ([#148](https://github.com/OneLiteFeatherNET/Corvus/issues/148)) ([85971d8](https://github.com/OneLiteFeatherNET/Corvus/commit/85971d8107c60ed1af1097302aebed5ac8f60d4d))
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.github.retrooper:packetevents-api to v2.15.0 ([#161](https://github.com/OneLiteFeatherNET/Corvus/issues/161)) ([2435e01](https://github.com/OneLiteFeatherNET/Corvus/commit/2435e0153264bca06938ee7898570b2dbf56fda5))
+* **deps:** update dependency com.google.protobuf:protobuf-java to v4.37.0 ([#164](https://github.com/OneLiteFeatherNET/Corvus/issues/164)) ([37f089d](https://github.com/OneLiteFeatherNET/Corvus/commit/37f089dd020727d7fd1b959e8db0867f7cdb35fb))
+* **deps:** update nettyversion to v4.2.22.final ([#160](https://github.com/OneLiteFeatherNET/Corvus/issues/160)) ([ff6991d](https://github.com/OneLiteFeatherNET/Corvus/commit/ff6991dcbbc33869f2c6eee0413bff8dc401ee14))
+
 ## [0.7.1](https://github.com/OneLiteFeatherNET/Corvus/compare/v0.7.0...v0.7.1) (2026-11-19)
 
 
