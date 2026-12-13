@@ -8,7 +8,7 @@ java {
 }
 
 val velocityVersion = "4.3.1"
-val packetEventsVersion = "2.15.0"
+val packetEventsVersion = "2.15.1"
 val nettyVersion = "4.2.22.Final"
 
 val generateTemplates = tasks.register<Copy>("generateTemplates") {
