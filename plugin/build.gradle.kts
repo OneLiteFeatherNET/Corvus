@@ -7,7 +7,7 @@ java {
     toolchain { languageVersion = JavaLanguageVersion.of(25) }
 }
 
-val velocityVersion = "4.4.0"
+val velocityVersion = "4.4.1"
 val packetEventsVersion = "2.15.1"
 val nettyVersion = "4.2.22.Final"
 
