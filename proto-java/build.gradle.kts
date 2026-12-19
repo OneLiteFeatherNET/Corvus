@@ -7,7 +7,7 @@ java {
     toolchain { languageVersion = JavaLanguageVersion.of(25) }
 }
 
-val protobufVersion = "4.37.0"
+val protobufVersion = "4.37.1"
 
 dependencies {
     api("com.google.protobuf:protobuf-java:$protobufVersion")
